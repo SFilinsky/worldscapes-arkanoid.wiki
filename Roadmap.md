@@ -1,0 +1,22 @@
+# Requirements
+
+## *Step 1:* PVP Arkanoid game room for two players. 
+
+### Problem statement:
+
+Arkanoid game room is application which uses Worldscapes Engine and represents single game instance. It does not define how game starts and should be run by matchmaking server later on. 
+
+#### Game flow:
+
+Two players open an app and gain control of one of two platforms. When (1) both players do first move action , game starts. 
+
+From this point ball moves non-stop. It bounces from left, right walls, platforms. With time it's speed grows so game becomes harder and harder. When ball touches wall behind player platform - player looses 1 point. If both players still have points - return to (1).
+
+Player who's opponent lost all their points wins. Game server has to be restarted now.
+
+#### Notes: 
+1. Player should be able to reconnect any time and play as same platform
+
+## *Step 2*: Matchmaking:
+
+## *Step 3*: Game menu and lobbies
