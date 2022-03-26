@@ -6,6 +6,8 @@
 
 Arkanoid game room is application which uses Worldscapes Engine and represents single game instance. It does not define how game starts and should be run by matchmaking server later on. 
 
+Game room is started from console and should accept game parameters as arguments. After game is finished room will have to notify external runner about result.
+
 #### Game flow:
 
 Two players open an app and gain control of one of two platforms. When (1) both players do first move action , game starts. 
