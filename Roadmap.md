@@ -19,6 +19,16 @@ Player who's opponent lost all their points wins. Game server has to be restarte
 #### Notes: 
 1. Player should be able to reconnect any time and play as same platform
 
+#### Game entity model:
+
+**Entities**:
+- Ball
+- Platform
+- Walls
+
+**Resources:**:
+- Time
+
 ## *Step 2*: Matchmaking
 
 ## *Step 3*: Game menu and lobbies
