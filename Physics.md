@@ -1,7 +1,10 @@
+# General description
+
 All physics object have mass, speed. Collisions are detected using colliders, which can be either circle or rectange. All collisions are perfectly elastic.
 
+# Ball
 
-Ball has circle collider. It moves linearly. 
+Ball has circle collider. It moves linearly and slowly gains speed with time.
 
 ## Ball movement case
 
