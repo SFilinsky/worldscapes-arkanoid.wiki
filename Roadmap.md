@@ -26,8 +26,16 @@ Player who's opponent lost all their points wins. Game server has to be restarte
 - Platform
 - Walls
 
-**Resources:**:
+**Resources:**
 - Time
+- Player info
+
+#### Mechanics:
+- Collisions
+- Player points
+- Player platform controls
+- Ball movement
+- Game start on action
 
 ## *Step 2*: Matchmaking
 
