@@ -41,3 +41,7 @@ Player who's opponent lost all their points wins. Game server has to be restarte
 ## *Step 2*: Matchmaking
 
 ## *Step 3*: Game menu and lobbies
+
+## *Step 4*: Statistics and analytics
+
+## *Step 5*: Additional game modes
