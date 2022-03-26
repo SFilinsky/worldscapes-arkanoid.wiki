@@ -21,12 +21,12 @@ Player who's opponent lost all their points wins. Game server has to be restarte
 
 #### Game entity model:
 
-**Entities**:
+*Entities:*
 - Ball
 - Platform
 - Walls
 
-**Resources:**
+*Resources:*
 - Time
 - Player info
 - Game info (start timestamp, duration)
