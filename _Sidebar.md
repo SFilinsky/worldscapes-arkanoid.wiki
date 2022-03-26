@@ -1,3 +1,3 @@
 * [Home](./Home)
-* [Roadmap](./Roadmap)
+* [Plan](./Plan)
 * [Ball Physics](./Ball-Physics)
