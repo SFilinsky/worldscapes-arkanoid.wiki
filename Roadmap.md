@@ -29,6 +29,7 @@ Player who's opponent lost all their points wins. Game server has to be restarte
 **Resources:**
 - Time
 - Player info
+- Game info (start timestamp, duration)
 
 #### Mechanics:
 - Collisions
