@@ -2,6 +2,11 @@
 
 All physics object have mass, speed. Collisions are detected using colliders, which can be either circle or rectange. All collisions are perfectly elastic.
 
+# World map
+
+World is represented as rectangle map of fixed size with certain `width` and `height`. Map parameters are stored in game settings.
+Map also has rectangle collider as it's border. Center of the map has coordinates `(0; 0).
+
 # Ball
 
 Ball has circle collider. It moves linearly and slowly gains speed with time.
