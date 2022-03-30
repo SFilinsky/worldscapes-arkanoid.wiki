@@ -38,6 +38,10 @@ Player who's opponent lost all their points wins. Game server has to be restarte
 - Ball movement
 - Game start on action
 
+### Controls
+
+Platforms are controled by the mouse. Every tick client takes current mouse position, calculates wanted platform position from it and sends update to server. Server in it's turn makes sure that platform is moved in direction of a mouse.
+
 ## *Step 2*: Matchmaking
 
 ## *Step 3*: Game menu and lobbies
