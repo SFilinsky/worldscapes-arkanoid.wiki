@@ -49,3 +49,5 @@ Platforms are controled by the mouse. Every tick client takes current mouse posi
 ## *Step 4*: Statistics and analytics
 
 ## *Step 5*: Additional game modes
+
+## *Step 6*: UI plugins
