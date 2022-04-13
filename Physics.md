@@ -9,7 +9,7 @@ Map also has rectangle collider as it's border. Center of the map has coordinate
 
 # Collision handling
 
-
+The idea is that collision Event should contain all the information needed to handle it. This means that different collisions should be handled separatelly.
 
 # Ball
 
