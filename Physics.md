@@ -1,6 +1,6 @@
 # General description
 
-All physics object have mass, speed. Collisions are detected using colliders, which can be either circle or rectange. All collisions are perfectly elastic.
+All physics objects have mass and speed. Collisions are detected using colliders, which can be either circles or rectangles. All collisions are perfectly elastic.
 
 # World map
 
